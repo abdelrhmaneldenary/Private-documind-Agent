@@ -1,6 +1,6 @@
 # 🧠 DocuMind: Agentic RAG System
 
-**[🔴 LIVE DEMO: Click here to chat with the Agent](https://YOUR-APP-LINK.streamlit.app)**
+**[🔴 LIVE DEMO: Click here to chat with the Agent](https://kwvsgxy6pkhb3tmr9jq5qz.streamlit.app/)**
 
 ## 🚀 Overview
 This is not just a standard RAG pipeline. It is an **Agentic System** built with **LangGraph** that reasons about your data.
@@ -23,3 +23,4 @@ Instead of blindly retrieving documents, the Agent:
 2. Install dependencies: `pip install -r requirements.txt`
 3. Add API keys to `.streamlit/secrets.toml`
 4. Run: `streamlit run src/app.py`
+
